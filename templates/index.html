@@ -1,0 +1,22 @@
+<h1>Inventory</h1>
+<a href="/add">Add Item</a>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Size</th>
+    <th>Stock</th>
+    <th>Released</th>
+    <th>Action</th>
+</tr>
+
+{% for item in items %}
+<tr>
+    <td>{{ item[1] }}</td>
+    <td>{{ item[2] }}</td>
+    <td>{{ item[3] }}</td>
+    <td>{{ item[4] }}</td>
+    <td><a href="/release/{{ item[0] }}">Release</a></td>
+</tr>
+{% endfor %}
+</table>
